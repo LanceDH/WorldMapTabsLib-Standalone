@@ -1,0 +1,21 @@
+﻿## Interface: 110207
+## Title: WorldMapTabsLib
+## Notes: Library to prevent overlapping addon tabs on the world map
+## IconTexture: Interface\AddOns\WorldMapTabsLib\LibIcon
+## Author: LanceDH
+## Version: 1.0.3
+
+## Category: Libraries
+## Category-deDE: Bibliotheken
+## Category-esES: Bibliotecas
+## Category-esMX: Bibliotecas
+## Category-frFR: Bibliothèques
+## Category-itIT: Librerie
+## Category-koKR:
+## Category-ptBR: Bibliotecas
+## Category-ruRU: Библиотеки
+## Category-zhCN: 函数库
+## Category-zhTW: 函式庫
+
+Libs\LibStub\LibStub.lua
+Libs\WorldMapTabsLib-1.0\WorldMapTabsLib-1.0.lua
