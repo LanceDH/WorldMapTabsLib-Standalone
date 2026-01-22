@@ -1,9 +1,9 @@
-﻿## Interface: 110207
+﻿## Interface: 120000
 ## Title: LibWorldMapTabs
 ## Notes: A Library to prevent overlapping addon tabs on the world map
 ## IconTexture: Interface\AddOns\LibWorldMapTabs\LibIcon
 ## Author: LanceDH
-## Version: 1.4
+## Version: 1.4.2
 
 ## Category: Libraries
 ## Category-deDE: Bibliotheken
